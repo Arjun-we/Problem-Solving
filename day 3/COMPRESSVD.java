@@ -1,0 +1,21 @@
+import java.util.*;
+class Codechef {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int t = sc.nextInt();
+        while (t-- > 0) {
+            int n = sc.nextInt();
+            int count = 0;
+            int previous = 0;
+            for (int i = 0; i < n; i++) {
+                int x = sc.nextInt();
+                if (i == 0 || x != previous) {
+                    count++;
+                }
+                previous = x;
+            }
+            System.out.println(count);
+        }
+        sc.close();
+    }
+}
